@@ -1,5 +1,21 @@
 [
   {
+    "id": "new_5days_1795927056747",
+    "at": "2026-11-29T04:37:36.748Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 1,
+    "changes": [
+      {
+        "malId": 63042,
+        "title": "Star Detective Precure!",
+        "episode": 43,
+        "mediaId": "GE00369495JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1795907233516",
     "at": "2026-11-28T23:07:13.516Z",
     "action": "auto/crunchyroll-5days-sync",
