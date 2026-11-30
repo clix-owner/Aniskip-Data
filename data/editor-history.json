@@ -1,5 +1,221 @@
 [
   {
+    "id": "new_5days_1796060803446",
+    "at": "2026-11-30T17:46:43.446Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 26,
+    "changes": [
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 5,
+        "mediaId": "GE00380352JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 9,
+        "mediaId": "GE00380356JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 2,
+        "mediaId": "GE00380349JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 3,
+        "mediaId": "GE00380350JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 6,
+        "mediaId": "GE00380353JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 8,
+        "mediaId": "GE00380355JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 1,
+        "mediaId": "GE00380348JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 7,
+        "mediaId": "GE00380354JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 4,
+        "mediaId": "GE00380351JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61483,
+        "title": "Jaadugar: A Witch in Mongolia",
+        "episode": 10,
+        "mediaId": "GE00380357JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 19,
+        "mediaId": "GN7UNX7W2",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 20,
+        "mediaId": "GK9UGV48K",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 26,
+        "mediaId": "G8WU73WW7",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 15,
+        "mediaId": "GX9U317KX",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 25,
+        "mediaId": "G2XUNX330",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 18,
+        "mediaId": "GJWUQNXJE",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 17,
+        "mediaId": "G14UVQEXM",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 14,
+        "mediaId": "G9DU9ZPDQ",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 16,
+        "mediaId": "G4VUWKXMN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 22,
+        "mediaId": "GVWU8NZZN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 23,
+        "mediaId": "G31UVK33E",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 24,
+        "mediaId": "GPWU8N55X",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40221,
+        "title": "Tower of God",
+        "episode": 21,
+        "mediaId": "GMKUE9451",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63712,
+        "title": "So What's Wrong with Getting Reborn as a Goblin?",
+        "episode": 9,
+        "mediaId": "GE00384323JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63409,
+        "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+        "episode": 9,
+        "mediaId": "GE00378322JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 39535,
+        "title": "Mushoku Tensei: Jobless Reincarnation",
+        "episode": 1,
+        "mediaId": "GE00374453JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1795994996726",
     "at": "2026-11-29T23:29:56.726Z",
     "action": "auto/crunchyroll-5days-sync",
