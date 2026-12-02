@@ -1,5 +1,149 @@
 [
   {
+    "id": "new_5days_1796204771759",
+    "at": "2026-12-02T09:46:11.759Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 17,
+    "changes": [
+      {
+        "malId": 59415,
+        "title": "Dark Machine: The Animation",
+        "episode": 8,
+        "mediaId": "GE00389731JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63489,
+        "title": "Red River",
+        "episode": 22,
+        "mediaId": "GE00379395JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63431,
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "episode": 9,
+        "mediaId": "GE00384395JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59517,
+        "title": "Chitose Is in the Ramune Bottle",
+        "episode": 15,
+        "mediaId": "GE00364813JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59517,
+        "title": "Chitose Is in the Ramune Bottle",
+        "episode": 21,
+        "mediaId": "GE00364827JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 15,
+        "mediaId": "GE00374512JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 18,
+        "mediaId": "GE00374515JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 16,
+        "mediaId": "GE00374513JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 13,
+        "mediaId": "GE00374510JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 17,
+        "mediaId": "GE00374514JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 20,
+        "mediaId": "GE00374517JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 14,
+        "mediaId": "GE00374511JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 19,
+        "mediaId": "GE00374516JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62981,
+        "title": "The Drops of God",
+        "episode": 21,
+        "mediaId": "GE00374518JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62171,
+        "title": "The Classroom of the Black Cat and a Witch",
+        "episode": 3,
+        "mediaId": "GE00376638JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62696,
+        "title": "Super Psychic Policeman Chojo",
+        "episode": 9,
+        "mediaId": "GE00389803JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63754,
+        "title": "The Cold Sato-san is Only Sweet to Me",
+        "episode": 9,
+        "mediaId": "GE00389855JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796060803446",
     "at": "2026-11-30T17:46:43.446Z",
     "action": "auto/crunchyroll-5days-sync",
