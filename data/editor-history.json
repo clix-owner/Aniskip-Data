@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1796376222296",
+    "at": "2026-12-04T09:23:42.296Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 51711,
+        "title": "The Iceblade Sorcerer Shall Rule the World",
+        "episode": 9,
+        "mediaId": "GE00384359JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59741,
+        "title": "The Exiled Heavy Knight Knows How to Game the System",
+        "episode": 23,
+        "mediaId": "GE00378042JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796306904622",
     "at": "2026-12-03T14:08:24.622Z",
     "action": "auto/crunchyroll-5days-sync",
