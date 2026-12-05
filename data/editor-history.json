@@ -1,5 +1,61 @@
 [
   {
+    "id": "new_5days_1796482493760",
+    "at": "2026-12-05T14:54:53.760Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 6,
+    "changes": [
+      {
+        "malId": 61153,
+        "title": "A Tale of the Secret Saint",
+        "episode": 3,
+        "mediaId": "GE00384075JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59644,
+        "title": "A Wild Last Boss Appeared!",
+        "episode": 11,
+        "mediaId": "GE00384107JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61153,
+        "title": "A Tale of the Secret Saint",
+        "episode": 11,
+        "mediaId": "GE00384083JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59787,
+        "title": "Romelia War Chronicle",
+        "episode": 10,
+        "mediaId": "GE00384300JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 235,
+        "title": "Detective Conan",
+        "episode": 1222,
+        "mediaId": "GE00390663JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61999,
+        "title": "The Vermilion Mask",
+        "episode": 9,
+        "mediaId": "GE00384371JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796447582345",
     "at": "2026-12-05T05:13:02.345Z",
     "action": "auto/crunchyroll-5days-sync",
