@@ -160510,6 +160510,25 @@
       }
     }
   },
+  "47790": {
+    "anilistId": 47790,
+    "malId": 47790,
+    "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+    "format": "TV",
+    "totalEpisodes": 0,
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 0,
+          "end": 102
+        },
+        "ed": {
+          "start": 102,
+          "end": 110
+        }
+      }
+    }
+  },
   "48760": {
     "anilistId": 48760,
     "malId": 48760,
@@ -161283,6 +161302,21 @@
         "ed": {
           "start": 1329,
           "end": 1418
+        }
+      }
+    }
+  },
+  "52347": {
+    "anilistId": 52347,
+    "malId": 52347,
+    "title": "Shangri-La Frontier",
+    "format": "TV",
+    "totalEpisodes": 0,
+    "episodes": {
+      "1": {
+        "ed": {
+          "start": 61,
+          "end": 65
         }
       }
     }
@@ -163252,6 +163286,16 @@
           "start": 60,
           "end": 90
         }
+      },
+      "35": {
+        "op": {
+          "start": 0,
+          "end": 5
+        },
+        "ed": {
+          "start": 60,
+          "end": 90
+        }
       }
     }
   },
@@ -164860,6 +164904,16 @@
         }
       },
       "9": {
+        "op": {
+          "start": 53,
+          "end": 143
+        },
+        "ed": {
+          "start": 1311,
+          "end": 1401
+        }
+      },
+      "10": {
         "op": {
           "start": 53,
           "end": 143

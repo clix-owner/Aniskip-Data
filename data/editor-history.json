@@ -1,5 +1,45 @@
 [
   {
+    "id": "new_5days_1796447582345",
+    "at": "2026-12-05T05:13:02.345Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 4,
+    "changes": [
+      {
+        "malId": 60153,
+        "title": "Rilakkuma",
+        "episode": 35,
+        "mediaId": "GE00375562JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63157,
+        "title": "Keroro☆",
+        "episode": 10,
+        "mediaId": "GE00385920JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52347,
+        "title": "Shangri-La Frontier",
+        "episode": 1,
+        "mediaId": "GE00395558JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 47790,
+        "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+        "episode": 1,
+        "mediaId": "GE00395561JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796414712947",
     "at": "2026-12-04T20:05:12.947Z",
     "action": "auto/crunchyroll-5days-sync",
