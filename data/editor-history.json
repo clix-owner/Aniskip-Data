@@ -1,5 +1,37 @@
 [
   {
+    "id": "new_5days_1796600702823",
+    "at": "2026-12-06T23:45:02.823Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 3,
+    "changes": [
+      {
+        "malId": 60260,
+        "title": "Hotel Inhumans",
+        "episode": 10,
+        "mediaId": "GE00384224JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63753,
+        "title": "From Far Away",
+        "episode": 10,
+        "mediaId": "GE00384188JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63367,
+        "title": "Dragon Ball Super: Beerus",
+        "episode": 9,
+        "mediaId": "GE00389321JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796568809579",
     "at": "2026-12-06T14:53:29.579Z",
     "action": "auto/crunchyroll-5days-sync",
