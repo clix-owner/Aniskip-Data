@@ -1,5 +1,45 @@
 [
   {
+    "id": "new_5days_1796568809579",
+    "at": "2026-12-06T14:53:29.579Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 4,
+    "changes": [
+      {
+        "malId": 63292,
+        "title": "Full Clearing Another World under a Goddess with Zero Believers",
+        "episode": 9,
+        "mediaId": "GE00384199JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 64340,
+        "title": "Overgeared",
+        "episode": 11,
+        "mediaId": "GE00384238JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62907,
+        "title": "Uncle's Obsession with Cute Things",
+        "episode": 10,
+        "mediaId": "GE00385456JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 49052,
+        "title": "Aoashi",
+        "episode": 10,
+        "mediaId": "GE00384118JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796532694764",
     "at": "2026-12-06T04:51:34.764Z",
     "action": "auto/crunchyroll-5days-sync",
