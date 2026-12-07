@@ -1,5 +1,125 @@
 [
   {
+    "id": "new_5days_1796665981608",
+    "at": "2026-12-07T17:53:01.608Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 14,
+    "changes": [
+      {
+        "malId": 63098,
+        "title": "Psyren",
+        "episode": 7,
+        "mediaId": "GE00384258JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 16,
+        "mediaId": "GWDU73X5J",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 20,
+        "mediaId": "G7PU3DEZD",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 17,
+        "mediaId": "GG1UXV93J",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 23,
+        "mediaId": "G4VUW79JD",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 13,
+        "mediaId": "GD9UEGKPX",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 21,
+        "mediaId": "G9DU92JQE",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 22,
+        "mediaId": "GX9U34XG3",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 14,
+        "mediaId": "GQJUMZJPQ",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 19,
+        "mediaId": "GEVUWQM23",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 18,
+        "mediaId": "G0DUMXP1G",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52588,
+        "title": "Kaiju No. 8",
+        "episode": 15,
+        "mediaId": "G50UMDP7X",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63712,
+        "title": "So What's Wrong with Getting Reborn as a Goblin?",
+        "episode": 10,
+        "mediaId": "GE00384324JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63409,
+        "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+        "episode": 10,
+        "mediaId": "GE00378323JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796600702823",
     "at": "2026-12-06T23:45:02.823Z",
     "action": "auto/crunchyroll-5days-sync",
