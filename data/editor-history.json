@@ -1,5 +1,85 @@
 [
   {
+    "id": "new_5days_1796845277380",
+    "at": "2026-12-09T19:41:17.380Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 9,
+    "changes": [
+      {
+        "malId": 54852,
+        "title": "A Returner's Magic Should Be Special",
+        "episode": 22,
+        "mediaId": "GE00384070JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 64344,
+        "title": "Dandivine",
+        "episode": 10,
+        "mediaId": "GE00389709JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 22,
+        "title": "The Prince of Tennis",
+        "episode": 11,
+        "mediaId": "GE00385663JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 435,
+        "title": "Magic Knight Rayearth",
+        "episode": 10,
+        "mediaId": "GE00385878JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61640,
+        "title": "Paws & Palaces",
+        "episode": 13,
+        "mediaId": "GE00375153JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 46471,
+        "title": "The Detective Is Already Dead",
+        "episode": 10,
+        "mediaId": "GE00389828JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52482,
+        "title": "Sasaki and Peeps",
+        "episode": 10,
+        "mediaId": "GE00328115JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 64084,
+        "title": "The World's Strongest Witch",
+        "episode": 10,
+        "mediaId": "GE00385851JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59637,
+        "title": "Huowang",
+        "episode": 1,
+        "mediaId": "GE00391094ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796785341900",
     "at": "2026-12-09T03:02:21.900Z",
     "action": "auto/crunchyroll-5days-sync",
