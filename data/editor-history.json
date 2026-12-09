@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1796785341900",
+    "at": "2026-12-09T03:02:21.900Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 59415,
+        "title": "Dark Machine: The Animation",
+        "episode": 9,
+        "mediaId": "GE00389732JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63489,
+        "title": "Red River",
+        "episode": 23,
+        "mediaId": "GE00379396JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796750811250",
     "at": "2026-12-08T17:26:51.250Z",
     "action": "auto/crunchyroll-5days-sync",
