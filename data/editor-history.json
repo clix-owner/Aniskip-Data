@@ -1,5 +1,61 @@
 [
   {
+    "id": "new_5days_1797050842357",
+    "at": "2026-12-12T04:47:22.357Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 6,
+    "changes": [
+      {
+        "malId": 60153,
+        "title": "Rilakkuma",
+        "episode": 36,
+        "mediaId": "GE00375563JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63157,
+        "title": "Keroro☆",
+        "episode": 11,
+        "mediaId": "GE00385921JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63061,
+        "title": "Please Excuse My Younger Brothers",
+        "episode": 23,
+        "mediaId": "GE00379532JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 58811,
+        "title": "TOUGEN ANKI",
+        "episode": 11,
+        "mediaId": "GE00390556JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63293,
+        "title": "Firefly Wedding",
+        "episode": 10,
+        "mediaId": "GE00384164JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 54492,
+        "title": "The Apothecary Diaries",
+        "episode": 59,
+        "mediaId": "GE00384337JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1796978670977",
     "at": "2026-12-11T08:44:30.977Z",
     "action": "auto/crunchyroll-5days-sync",
