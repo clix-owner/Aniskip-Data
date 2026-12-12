@@ -1,5 +1,101 @@
 [
   {
+    "id": "new_5days_1797110175324",
+    "at": "2026-12-12T21:16:15.324Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 11,
+    "changes": [
+      {
+        "malId": 51051,
+        "title": "Dreamland",
+        "episode": 9,
+        "mediaId": "GE00384153FRFR",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63053,
+        "title": "Horror Collector",
+        "episode": 10,
+        "mediaId": "GE00389755JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 34572,
+        "title": "Black Clover",
+        "episode": 181,
+        "mediaId": "GE00385482JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62524,
+        "title": "#I'm Looking For a Zombie",
+        "episode": 10,
+        "mediaId": "GE00384058JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61153,
+        "title": "A Tale of the Secret Saint",
+        "episode": 4,
+        "mediaId": "GE00384076JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59644,
+        "title": "A Wild Last Boss Appeared!",
+        "episode": 12,
+        "mediaId": "GE00384108JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61153,
+        "title": "A Tale of the Secret Saint",
+        "episode": 12,
+        "mediaId": "GE00384084JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59787,
+        "title": "Romelia War Chronicle",
+        "episode": 11,
+        "mediaId": "GE00384301JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 235,
+        "title": "Detective Conan",
+        "episode": 1223,
+        "mediaId": "GE00390664JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59637,
+        "title": "Huowang",
+        "episode": 2,
+        "mediaId": "GE00391095ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61999,
+        "title": "The Vermilion Mask",
+        "episode": 10,
+        "mediaId": "GE00384372JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797050842357",
     "at": "2026-12-12T04:47:22.357Z",
     "action": "auto/crunchyroll-5days-sync",
