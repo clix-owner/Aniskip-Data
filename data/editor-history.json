@@ -1,5 +1,37 @@
 [
   {
+    "id": "new_5days_1797158906355",
+    "at": "2026-12-13T10:48:26.355Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 3,
+    "changes": [
+      {
+        "malId": 49052,
+        "title": "Aoashi",
+        "episode": 11,
+        "mediaId": "GE00384119JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 18689,
+        "title": "Ace of the Diamond",
+        "episode": 23,
+        "mediaId": "GE00375485JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63042,
+        "title": "Star Detective Precure!",
+        "episode": 45,
+        "mediaId": "GE00369499JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797110175324",
     "at": "2026-12-12T21:16:15.324Z",
     "action": "auto/crunchyroll-5days-sync",
