@@ -1,5 +1,69 @@
 [
   {
+    "id": "new_5days_1797356305280",
+    "at": "2026-12-15T17:38:25.280Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 7,
+    "changes": [
+      {
+        "malId": 63489,
+        "title": "Red River",
+        "episode": 24,
+        "mediaId": "GE00379397JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59517,
+        "title": "Chitose Is in the Ramune Bottle",
+        "episode": 23,
+        "mediaId": "GE00364831JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62171,
+        "title": "The Classroom of the Black Cat and a Witch",
+        "episode": 5,
+        "mediaId": "GE00376640JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63431,
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "episode": 11,
+        "mediaId": "GE00384397JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62696,
+        "title": "Super Psychic Policeman Chojo",
+        "episode": 11,
+        "mediaId": "GE00389805JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63818,
+        "title": "Battle Spirits [Re] Zekkai no Ku",
+        "episode": 10,
+        "mediaId": "GE00385803JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63754,
+        "title": "The Cold Sato-san is Only Sweet to Me",
+        "episode": 11,
+        "mediaId": "GE00389857JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797292445173",
     "at": "2026-12-14T23:54:05.173Z",
     "action": "auto/crunchyroll-5days-sync",
