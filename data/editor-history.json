@@ -1,5 +1,21 @@
 [
   {
+    "id": "new_5days_1797408963528",
+    "at": "2026-12-16T08:16:03.528Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 1,
+    "changes": [
+      {
+        "malId": 59415,
+        "title": "Dark Machine: The Animation",
+        "episode": 10,
+        "mediaId": "GE00389733JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797356305280",
     "at": "2026-12-15T17:38:25.280Z",
     "action": "auto/crunchyroll-5days-sync",
