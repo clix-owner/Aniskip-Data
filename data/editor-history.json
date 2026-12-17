@@ -1,5 +1,213 @@
 [
   {
+    "id": "new_5days_1797543460063",
+    "at": "2026-12-17T21:37:40.063Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 25,
+    "changes": [
+      {
+        "malId": 51711,
+        "title": "The Iceblade Sorcerer Shall Rule the World",
+        "episode": 11,
+        "mediaId": "GE00384361JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 8,
+        "mediaId": "GY19NXWGR",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 19,
+        "mediaId": "G619NX2GY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 1,
+        "mediaId": "GR2P14JJR",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 9,
+        "mediaId": "G6NQPVN26",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 20,
+        "mediaId": "GRNQPV92R",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 16,
+        "mediaId": "GY091XP7Y",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 2,
+        "mediaId": "GRZX2JV8Y",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 11,
+        "mediaId": "GR3V7K096",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 3,
+        "mediaId": "G6Q4KWDGR",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 12,
+        "mediaId": "GY2P14GJY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 5,
+        "mediaId": "GR091X57R",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 7,
+        "mediaId": "G6X01JGEY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 13,
+        "mediaId": "GYZX2JE86",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 21,
+        "mediaId": "GYMGDE7ZY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 15,
+        "mediaId": "G6WEZ43E6",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 10,
+        "mediaId": "GRMGDEJZR",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 6,
+        "mediaId": "GR7579XKY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 4,
+        "mediaId": "GYWEZ4WEY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 22,
+        "mediaId": "GY3V7KQ9R",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 14,
+        "mediaId": "GRQ4KW1GY",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 18,
+        "mediaId": "GRX01JPE6",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 23273,
+        "title": "Your lie in April",
+        "episode": 17,
+        "mediaId": "GY75790K6",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59741,
+        "title": "The Exiled Heavy Knight Knows How to Game the System",
+        "episode": 25,
+        "mediaId": "GE00378044JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63337,
+        "title": "FX Fighter Kurumi-chan",
+        "episode": 12,
+        "mediaId": "GE00384214JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797453351260",
     "at": "2026-12-16T20:35:51.260Z",
     "action": "auto/crunchyroll-5days-sync",
