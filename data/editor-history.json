@@ -1,5 +1,149 @@
 [
   {
+    "id": "new_5days_1797613568043",
+    "at": "2026-12-18T17:06:08.043Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 17,
+    "changes": [
+      {
+        "malId": 63061,
+        "title": "Please Excuse My Younger Brothers",
+        "episode": 24,
+        "mediaId": "GE00379533JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 6,
+        "mediaId": "GE00375122JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 5,
+        "mediaId": "GE00375121JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 10,
+        "mediaId": "GE00375126JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 12,
+        "mediaId": "GE00375128JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 9,
+        "mediaId": "GE00375125JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 1,
+        "mediaId": "GE00375117JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 2,
+        "mediaId": "GE00375118JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 8,
+        "mediaId": "GE00375124JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 3,
+        "mediaId": "GE00375119JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 4,
+        "mediaId": "GE00375120JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 11,
+        "mediaId": "GE00375127JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 40839,
+        "title": "Rent-a-Girlfriend",
+        "episode": 7,
+        "mediaId": "GE00375123JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 58811,
+        "title": "TOUGEN ANKI",
+        "episode": 12,
+        "mediaId": "GE00390557JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63293,
+        "title": "Firefly Wedding",
+        "episode": 11,
+        "mediaId": "GE00384165JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61014,
+        "title": "A Certain Dark Item",
+        "episode": 10,
+        "mediaId": "GE00389360JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 54492,
+        "title": "The Apothecary Diaries",
+        "episode": 60,
+        "mediaId": "GE00384338JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797543460063",
     "at": "2026-12-17T21:37:40.063Z",
     "action": "auto/crunchyroll-5days-sync",
