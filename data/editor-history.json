@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1797649574245",
+    "at": "2026-12-19T03:06:14.245Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 60153,
+        "title": "Rilakkuma",
+        "episode": 37,
+        "mediaId": "GE00375564JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63157,
+        "title": "Keroro☆",
+        "episode": 12,
+        "mediaId": "GE00385922JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797613568043",
     "at": "2026-12-18T17:06:08.043Z",
     "action": "auto/crunchyroll-5days-sync",
