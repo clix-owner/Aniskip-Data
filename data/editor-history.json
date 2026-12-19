@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1797712966349",
+    "at": "2026-12-19T20:42:46.349Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 51051,
+        "title": "Dreamland",
+        "episode": 10,
+        "mediaId": "GE00384154FRFR",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63053,
+        "title": "Horror Collector",
+        "episode": 11,
+        "mediaId": "GE00389756JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797696924692",
     "at": "2026-12-19T16:15:24.692Z",
     "action": "auto/crunchyroll-5days-sync",
