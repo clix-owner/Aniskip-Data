@@ -1,5 +1,53 @@
 [
   {
+    "id": "new_5days_1797696924692",
+    "at": "2026-12-19T16:15:24.692Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 5,
+    "changes": [
+      {
+        "malId": 34572,
+        "title": "Black Clover",
+        "episode": 182,
+        "mediaId": "GE00385483JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62524,
+        "title": "#I'm Looking For a Zombie",
+        "episode": 11,
+        "mediaId": "GE00384059JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61153,
+        "title": "A Tale of the Secret Saint",
+        "episode": 13,
+        "mediaId": "GE00384085JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59787,
+        "title": "Romelia War Chronicle",
+        "episode": 12,
+        "mediaId": "GE00384302JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 235,
+        "title": "Detective Conan",
+        "episode": 1224,
+        "mediaId": "GE00390665JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797678838303",
     "at": "2026-12-19T11:13:58.303Z",
     "action": "auto/crunchyroll-5days-sync",
