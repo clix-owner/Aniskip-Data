@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1797765817763",
+    "at": "2026-12-20T11:23:37.763Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 49052,
+        "title": "Aoashi",
+        "episode": 12,
+        "mediaId": "GE00384120JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 18689,
+        "title": "Ace of the Diamond",
+        "episode": 24,
+        "mediaId": "GE00375486JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797735049065",
     "at": "2026-12-20T02:50:49.065Z",
     "action": "auto/crunchyroll-5days-sync",
