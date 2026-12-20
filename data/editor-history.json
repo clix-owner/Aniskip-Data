@@ -1,5 +1,53 @@
 [
   {
+    "id": "new_5days_1797784269035",
+    "at": "2026-12-20T16:31:09.035Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 5,
+    "changes": [
+      {
+        "malId": 63753,
+        "title": "From Far Away",
+        "episode": 12,
+        "mediaId": "GE00384190JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63367,
+        "title": "Dragon Ball Super: Beerus",
+        "episode": 11,
+        "mediaId": "GE00389323JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 60260,
+        "title": "Hotel Inhumans",
+        "episode": 12,
+        "mediaId": "GE00384226JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63292,
+        "title": "Full Clearing Another World under a Goddess with Zero Believers",
+        "episode": 11,
+        "mediaId": "GE00384201JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62907,
+        "title": "Uncle's Obsession with Cute Things",
+        "episode": 12,
+        "mediaId": "GE00385458JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797765817763",
     "at": "2026-12-20T11:23:37.763Z",
     "action": "auto/crunchyroll-5days-sync",
