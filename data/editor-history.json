@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1797860950057",
+    "at": "2026-12-21T13:49:10.057Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 63712,
+        "title": "So What's Wrong with Getting Reborn as a Goblin?",
+        "episode": 12,
+        "mediaId": "GE00384326JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63409,
+        "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+        "episode": 12,
+        "mediaId": "GE00378325JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797784269035",
     "at": "2026-12-20T16:31:09.035Z",
     "action": "auto/crunchyroll-5days-sync",
