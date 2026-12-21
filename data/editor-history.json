@@ -1,5 +1,21 @@
 [
   {
+    "id": "new_5days_1797897296484",
+    "at": "2026-12-21T23:54:56.484Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 1,
+    "changes": [
+      {
+        "malId": 63098,
+        "title": "Psyren",
+        "episode": 9,
+        "mediaId": "GE00384260JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797860950057",
     "at": "2026-12-21T13:49:10.057Z",
     "action": "auto/crunchyroll-5days-sync",
