@@ -1,5 +1,69 @@
 [
   {
+    "id": "new_5days_1797979082327",
+    "at": "2026-12-22T22:38:02.327Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 7,
+    "changes": [
+      {
+        "malId": 59415,
+        "title": "Dark Machine: The Animation",
+        "episode": 11,
+        "mediaId": "GE00389734JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59517,
+        "title": "Chitose Is in the Ramune Bottle",
+        "episode": 24,
+        "mediaId": "GE00364833JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62171,
+        "title": "The Classroom of the Black Cat and a Witch",
+        "episode": 6,
+        "mediaId": "GE00376641JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63431,
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "episode": 12,
+        "mediaId": "GE00384398JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62696,
+        "title": "Super Psychic Policeman Chojo",
+        "episode": 12,
+        "mediaId": "GE00389806JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63818,
+        "title": "Battle Spirits [Re] Zekkai no Ku",
+        "episode": 11,
+        "mediaId": "GE00385804JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63754,
+        "title": "The Cold Sato-san is Only Sweet to Me",
+        "episode": 12,
+        "mediaId": "GE00389858JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797897296484",
     "at": "2026-12-21T23:54:56.484Z",
     "action": "auto/crunchyroll-5days-sync",
