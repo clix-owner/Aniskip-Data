@@ -1,5 +1,61 @@
 [
   {
+    "id": "new_5days_1798064710046",
+    "at": "2026-12-23T22:25:10.046Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 6,
+    "changes": [
+      {
+        "malId": 54852,
+        "title": "A Returner's Magic Should Be Special",
+        "episode": 24,
+        "mediaId": "GE00384072JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 64344,
+        "title": "Dandivine",
+        "episode": 12,
+        "mediaId": "GE00389711JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 22,
+        "title": "The Prince of Tennis",
+        "episode": 13,
+        "mediaId": "GE00385665JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61640,
+        "title": "Paws & Palaces",
+        "episode": 15,
+        "mediaId": "GE00385729ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 46471,
+        "title": "The Detective Is Already Dead",
+        "episode": 12,
+        "mediaId": "GE00389830JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 64084,
+        "title": "The World's Strongest Witch",
+        "episode": 12,
+        "mediaId": "GE00385853JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1797979082327",
     "at": "2026-12-22T22:38:02.327Z",
     "action": "auto/crunchyroll-5days-sync",
