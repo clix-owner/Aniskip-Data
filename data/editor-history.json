@@ -1,5 +1,45 @@
 [
   {
+    "id": "new_5days_1798319610157",
+    "at": "2026-12-26T21:13:30.157Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 4,
+    "changes": [
+      {
+        "malId": 63053,
+        "title": "Horror Collector",
+        "episode": 12,
+        "mediaId": "GE00389757JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 34572,
+        "title": "Black Clover",
+        "episode": 183,
+        "mediaId": "GE00385484JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62524,
+        "title": "#I'm Looking For a Zombie",
+        "episode": 12,
+        "mediaId": "GE00384060JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 235,
+        "title": "Detective Conan",
+        "episode": 1225,
+        "mediaId": "GE00390666JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798286827172",
     "at": "2026-12-26T12:07:07.172Z",
     "action": "auto/crunchyroll-5days-sync",
