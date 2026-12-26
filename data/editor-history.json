@@ -1,5 +1,21 @@
 [
   {
+    "id": "new_5days_1798256999891",
+    "at": "2026-12-26T03:49:59.891Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 1,
+    "changes": [
+      {
+        "malId": 60153,
+        "title": "Rilakkuma",
+        "episode": 38,
+        "mediaId": "GE00375565JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798237091474",
     "at": "2026-12-25T22:18:11.474Z",
     "action": "auto/crunchyroll-5days-sync",
