@@ -1,5 +1,37 @@
 [
   {
+    "id": "new_5days_1798286827172",
+    "at": "2026-12-26T12:07:07.172Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 3,
+    "changes": [
+      {
+        "malId": 59637,
+        "title": "Huowang",
+        "episode": 6,
+        "mediaId": "GE00391099ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 59637,
+        "title": "Huowang",
+        "episode": 5,
+        "mediaId": "GE00391098ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 61999,
+        "title": "The Vermilion Mask",
+        "episode": 12,
+        "mediaId": "GE00384374JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798256999891",
     "at": "2026-12-26T03:49:59.891Z",
     "action": "auto/crunchyroll-5days-sync",
