@@ -1,5 +1,69 @@
 [
   {
+    "id": "new_5days_1798374090173",
+    "at": "2026-12-27T12:21:30.173Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 7,
+    "changes": [
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 5,
+        "mediaId": "GE00393525JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 3,
+        "mediaId": "GE00393523JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 4,
+        "mediaId": "GE00393524JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 7,
+        "mediaId": "GE00393527JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 2,
+        "mediaId": "GE00393522JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 1,
+        "mediaId": "GE00393521JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 65323,
+        "title": "Spirit Circle",
+        "episode": 6,
+        "mediaId": "GE00393526JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798341949277",
     "at": "2026-12-27T03:25:49.277Z",
     "action": "auto/crunchyroll-5days-sync",
