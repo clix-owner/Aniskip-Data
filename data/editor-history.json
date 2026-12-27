@@ -1,5 +1,37 @@
 [
   {
+    "id": "new_5days_1798407681395",
+    "at": "2026-12-27T21:41:21.395Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 3,
+    "changes": [
+      {
+        "malId": 60260,
+        "title": "Hotel Inhumans",
+        "episode": 13,
+        "mediaId": "GE00384227JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63367,
+        "title": "Dragon Ball Super: Beerus",
+        "episode": 12,
+        "mediaId": "GE00389324JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 63292,
+        "title": "Full Clearing Another World under a Goddess with Zero Believers",
+        "episode": 12,
+        "mediaId": "GE00384202JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798374090173",
     "at": "2026-12-27T12:21:30.173Z",
     "action": "auto/crunchyroll-5days-sync",
