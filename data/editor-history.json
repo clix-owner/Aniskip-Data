@@ -1,5 +1,77 @@
 [
   {
+    "id": "new_5days_1798470390403",
+    "at": "2026-12-28T15:06:30.403Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 8,
+    "changes": [
+      {
+        "malId": 63098,
+        "title": "Psyren",
+        "episode": 10,
+        "mediaId": "GE00384261JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 19,
+        "mediaId": "G14U415Z8",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 20,
+        "mediaId": "GJWU20KDM",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 21,
+        "mediaId": "GN7UD103W",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 22,
+        "mediaId": "GK9U3KWP4",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 24,
+        "mediaId": "GWDU8J0Z5",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 23,
+        "mediaId": "G50UZVG3W",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 52991,
+        "title": "Frieren: Beyond Journey’s End",
+        "episode": 25,
+        "mediaId": "GG1U2N1PQ",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798407681395",
     "at": "2026-12-27T21:41:21.395Z",
     "action": "auto/crunchyroll-5days-sync",
