@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1798671928488",
+    "at": "2026-12-30T23:05:28.488Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 61640,
+        "title": "Paws & Palaces",
+        "episode": 16,
+        "mediaId": "GE00375156JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 46471,
+        "title": "The Detective Is Already Dead",
+        "episode": 13,
+        "mediaId": "GE00389831JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798584989024",
     "at": "2026-12-29T22:56:29.024Z",
     "action": "auto/crunchyroll-5days-sync",
