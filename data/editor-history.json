@@ -1,5 +1,29 @@
 [
   {
+    "id": "new_5days_1798690818604",
+    "at": "2026-12-31T04:20:18.604Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 2,
+    "changes": [
+      {
+        "malId": 62748,
+        "title": "Star Gate",
+        "episode": 1,
+        "mediaId": "GE00396943ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      },
+      {
+        "malId": 62748,
+        "title": "Star Gate",
+        "episode": 2,
+        "mediaId": "GE00396944ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798671928488",
     "at": "2026-12-30T23:05:28.488Z",
     "action": "auto/crunchyroll-5days-sync",

@@ -166019,6 +166019,35 @@
       }
     }
   },
+  "62748": {
+    "anilistId": 62748,
+    "malId": 62748,
+    "title": "Star Gate",
+    "format": "TV",
+    "totalEpisodes": 0,
+    "episodes": {
+      "1": {
+        "op": {
+          "start": 22,
+          "end": 110
+        },
+        "ed": {
+          "start": 1056,
+          "end": 1147
+        }
+      },
+      "2": {
+        "op": {
+          "start": 22,
+          "end": 110
+        },
+        "ed": {
+          "start": 1019,
+          "end": 1109
+        }
+      }
+    }
+  },
   "62907": {
     "anilistId": 62907,
     "malId": 62907,
