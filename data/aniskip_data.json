@@ -168259,6 +168259,21 @@
       }
     }
   },
+  "64467": {
+    "anilistId": 64467,
+    "malId": 64467,
+    "title": "The Fledgling Demon Lord's Starter Shop",
+    "format": "TV",
+    "totalEpisodes": 0,
+    "episodes": {
+      "1": {
+        "ed": {
+          "start": 1330,
+          "end": 1420
+        }
+      }
+    }
+  },
   "64913": {
     "anilistId": 64913,
     "malId": 64913,

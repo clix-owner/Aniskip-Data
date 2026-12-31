@@ -1,5 +1,21 @@
 [
   {
+    "id": "new_5days_1798757833515",
+    "at": "2026-12-31T22:57:13.515Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 1,
+    "changes": [
+      {
+        "malId": 64467,
+        "title": "The Fledgling Demon Lord's Starter Shop",
+        "episode": 1,
+        "mediaId": "GE00392601JAJP",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798690818604",
     "at": "2026-12-31T04:20:18.604Z",
     "action": "auto/crunchyroll-5days-sync",
