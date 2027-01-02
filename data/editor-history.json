@@ -1,5 +1,21 @@
 [
   {
+    "id": "new_5days_1798894094664",
+    "at": "2027-01-02T12:48:14.664Z",
+    "action": "auto/crunchyroll-5days-sync",
+    "count": 1,
+    "changes": [
+      {
+        "malId": 59637,
+        "title": "Huowang",
+        "episode": 7,
+        "mediaId": "GE00391100ZHCN",
+        "source": "crunchyroll/videos-new-5days",
+        "after": "synced timestamps"
+      }
+    ]
+  },
+  {
     "id": "new_5days_1798757833515",
     "at": "2026-12-31T22:57:13.515Z",
     "action": "auto/crunchyroll-5days-sync",
